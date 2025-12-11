@@ -1,0 +1,13 @@
+.slider{ position:relative; overflow:hidden; border-radius:8px}
+.slides{ display:flex; transition:transform 0.45s ease; will-change:transform}
+.slide{ min-width:100%; display:block; object-fit:cover; max-height:420px }
+.slider-btn{
+  position:absolute; top:50%; transform:translateY(-50%);
+  background:rgba(0,0,0,0.45); color:#fff; border:none; padding:10px 14px; border-radius:6px; cursor:pointer;
+}
+.slider-btn.prev{ left:10px }
+.slider-btn.next{ right:10px }
+
+@media (max-width:600px){
+  .slider-btn{ padding:8px 10px }
+}
